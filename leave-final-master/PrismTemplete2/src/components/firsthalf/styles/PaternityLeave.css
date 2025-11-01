@@ -1,0 +1,615 @@
+/* --- Global Styles --- */
+/* html,
+body {
+  overflow-x: hidden;
+} */
+
+/* --- Container Styles --- */
+.apply-leave-container-Paternity {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0;
+  background: #ffffff;
+  font-family: "Samsung InterFace", "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  width: 100%;
+  min-height: 100vh;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  overflow-x: hidden;
+}
+
+.employee-submit-text-Paternity {
+  font-size: 0.65em;
+  font-weight: 600;
+}
+
+/* --- Section Styles --- */
+.apply-leave-section-Paternity {
+  background: #f9fafb;
+  padding: 20px 24px;
+  margin: 0 16px 16px 16px;
+  border-radius: 8px;
+}
+
+.apply-leave-content-Paternity {
+  max-width: none;
+  margin: 0;
+  width: 100%;
+}
+
+.apply-approval-section-Paternity {
+  background: transparent;
+  border-radius: 0;
+  padding: 0;
+  box-shadow: none;
+}
+
+/* --- Header Styles --- */
+.section-header-Paternity {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  border-bottom: none;
+  position: relative;
+}
+
+.section-header-left-Paternity {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.apply-icon-Paternity {
+  width: 20px;
+  height: 20px;
+}
+
+.section-title-Paternity {
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+}
+
+.header-right-controls-Paternity {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.leave-balance-text-Paternity {
+  font-size: 14px;
+  font-weight: 700;
+  color: #333;
+}
+
+.leave-days-highlight-Paternity {
+  color: #009951; /* Or a specific green hex code like #28a745 */
+  font-weight: 700; /* Optional: Make it bold */
+}
+
+/* --- Note Panel Styles --- */
+div.section-header-Paternity div.note-wrapper-Paternity {
+  position: relative; /* Positioning anchor */
+}
+
+div.section-header-Paternity
+  div.note-wrapper-Paternity
+  button.note-fab-Paternity {
+  position: static; /* Let it sit in the flex layout */
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+}
+
+div.note-wrapper-Paternity button.note-fab-Paternity:focus {
+  outline: none;
+}
+
+div.note-wrapper-Paternity .note-icon-Paternity {
+  width: 29px;
+  height: 34px;
+}
+
+div.section-header-Paternity
+  div.note-wrapper-Paternity
+  div.note-panel-Paternity {
+  position: absolute;
+  top: 100%; /* Below the button */
+  right: 0; /* Align right */
+  margin-top: 8px; /* Space */
+  width: clamp(320px, 40vw, 540px);
+  z-index: 10;
+  background: #ffffff;
+  color: #606060;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 14px 16px;
+  font-size: 14px;
+  line-height: 1.6;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+div.section-header-Paternity
+  div.note-wrapper-Paternity
+  div.note-panel-Paternity::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  right: 18px;
+  width: 0;
+  height: 0;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-bottom: 8px solid #ffffff;
+  filter: drop-shadow(0 -1px 0 #e0e0e0);
+}
+
+div.note-panel-Paternity .note-close-Paternity {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  border: none;
+  outline: none;
+  background-color: rgba(56, 174, 224, 1);
+  color: #ffffff;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-weight: 400;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  padding: 0;
+  padding-bottom: 2px;
+}
+
+div.note-panel-Paternity .note-panel-header-Paternity {
+  font-weight: 700;
+  font-size: 14px;
+  color: rgba(32, 34, 36, 1);
+  margin-bottom: 8px;
+}
+
+div.note-panel-Paternity .note-list-Paternity {
+  margin: 0;
+  padding-left: 18px;
+}
+
+/* --- Apply/Cancel Container & Controls --- */
+.apply-cancel-container-Paternity {
+  background: #f9fafb;
+  border-radius: 8px;
+  /* padding: 16px; */
+  margin-bottom: 16px;
+  position: relative;
+}
+
+.apply-cancel-container-Paternity .row-Paternity {
+  display: grid;
+  grid-template-columns: 0.6fr 0.6fr 0.6fr auto;
+  gap: 24px;
+  margin-bottom: 12px; /* Add spacing between rows */
+}
+
+/* Specific grid for control rows */
+.apply-cancel-container-Paternity .row-Paternity.controls-row-Paternity {
+  grid-template-columns: 0.6fr 0.6fr 0.6fr auto;
+}
+
+.day-type-section-Paternity {
+  margin: 0;
+}
+
+.control-Paternity {
+  display: flex;
+  flex-direction: column;
+  width: 410px; /* Ensure controls don't get too small */
+}
+.control-label-Paternity {
+  display: block;
+  font-weight: 650;
+  color: #333;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+.control-select-Paternity {
+  height: 48px; /* Match date input height */
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  padding: 8px 36px 8px 12px;
+  background: #fff;
+  font-family: inherit;
+  appearance: none;
+  background-image: url("../assets/svg/chevron-down.svg");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 16px 16px;
+  color: rgba(32, 34, 36, 1);
+  width: 410px;
+  box-sizing: border-box;
+}
+.control-select-Paternity option {
+  color: rgba(32, 34, 36, 1);
+}
+
+.date-input-Paternity {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 410px;
+}
+.date-native-Paternity {
+  height: 40px;
+  width: 410px;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  padding: 8px 44px 8px 12px;
+  background: #fff;
+  font-family: inherit;
+  color: rgba(32, 34, 36, 1);
+  box-sizing: border-box;
+}
+.date-native-Paternity::placeholder {
+  color: rgba(32, 34, 36, 1);
+  opacity: 1;
+  width: 410px;
+}
+/* Style React DatePicker input like native */
+.react-datepicker__input-container input.date-native-Paternity {
+  height: 48px;
+  width: 410px;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  padding: 8px 44px 8px 12px;
+  background: #fff;
+  font-family: inherit;
+  color: rgba(32, 34, 36, 1);
+  box-sizing: border-box;
+}
+
+.date-button-Paternity {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  pointer-events: none; /* Icon doesn't block clicks on input */
+  z-index: 2;
+}
+.date-icon-Paternity {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+.add-to-list-Paternity {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  justify-self: start;
+}
+.add-to-leave-Paternity {
+  height: 40px; /* Match input height */
+  /* margin-left: 23px; */
+  padding: 0 14px;
+  border: 1px solid rgba(232, 231, 227, 1);
+  color: rgba(56, 174, 224, 1);
+  background: rgba(255, 255, 255, 1);
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  /* text-transform: lowercase; */
+}
+.add-to-leave-icon-Paternity {
+  width: 24px;
+  height: 24px;
+}
+.add-to-leave-text-Paternity {
+  line-height: 1;
+  margin: 0; /* Remove default paragraph margin */
+}
+
+/* --- Radio Button Styles --- */
+.request-type-section-Paternity,
+.day-type-section-Paternity {
+  margin-bottom: 0; /* Handled by row gap */
+}
+
+.request-type-label-Paternity {
+  display: block;
+  font-weight: 650;
+  color: #333 !important;
+  margin-bottom: 12px;
+  font-size: 15px;
+  visibility: visible !important;
+}
+
+.request-type-options-Paternity {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+}
+
+.request-type-options-Paternity .radio-option-Paternity {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  position: relative;
+  white-space: nowrap;
+}
+
+.request-type-options-Paternity .radio-option-Paternity input[type="radio"] {
+  margin: 0;
+  width: 18px;
+  height: 18px;
+  appearance: none;
+  border: 2px solid #dee2e6;
+  border-radius: 50%;
+  background: white;
+  position: relative;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.request-type-options-Paternity
+  .radio-option-Paternity
+  input[type="radio"]:checked {
+  border-color: rgba(56, 174, 224, 1);
+  background: white;
+}
+
+.request-type-options-Paternity
+  .radio-option-Paternity
+  input[type="radio"]:checked::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(56, 174, 224, 1) !important;
+}
+
+.request-type-options-Paternity
+  .radio-option-Paternity
+  input[type="radio"]:checked
+  + .radio-text-Paternity {
+  font-weight: 500;
+  color: #333;
+}
+
+.radio-text-Paternity {
+  font-size: 14px;
+  color: #333 !important;
+  visibility: visible !important;
+  display: block !important;
+}
+
+.acknowledgement-checkbox-Paternity {
+  display: flex;
+  align-items: center; /* Vertically align checkbox and text */
+  gap: 8px; /* Space between checkbox and text */
+  margin-top: 24px; /* Space above the checkbox */
+  margin-bottom: 24px; /* Space below the checkbox */
+  font-size: 14px;
+  color: #000000; /* Text color */
+  font-weight: 400;
+}
+
+.acknowledgement-checkbox-Paternity input[type="checkbox"] {
+  width: 18px; /* Checkbox size */
+  height: 18px;
+  margin: 0; /* Remove default margin */
+  cursor: pointer;
+  accent-color: #2f80ed;
+  appearance: none;
+  border: 2px solid #d0d0d0;
+  border-radius: 3px;
+  background-color: white; /* White background when unchecked */
+  position: relative;
+}
+
+.acknowledgement-checkbox-Paternity input[type="checkbox"]:checked {
+  background-color: #2f80ed;
+  border-color: #2f80ed;
+}
+
+.acknowledgement-checkbox-Paternity input[type="checkbox"]:checked::before {
+  content: "✓";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.acknowledgement-checkbox-Paternity label {
+  cursor: pointer;
+  margin: 0; /* Remove default margin */
+  color: #333 !important; /* Change to dark text color for visibility */
+}
+
+/* --- Text Area Styles --- */
+.reason-section-Paternity,
+.comment-section-Paternity {
+  margin-bottom: 16px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.reason-label-Paternity,
+.comment-label-Paternity {
+  display: block;
+  font-weight: 650;
+  color: #333;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.reason-textarea-Paternity,
+.comment-textarea-Paternity {
+  width: 100%;
+  min-height: 90px;
+  max-height: 150px; /* Allow slightly more height */
+  padding: 10px 12px; /* Adjusted padding */
+  border: 1px solid #d0d5dd;
+  background-color: white;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+  color: #333;
+  resize: none; /* Allow vertical resize */
+  line-height: 1.4;
+  box-sizing: border-box;
+  margin: 0;
+  align-content: center;
+}
+
+.reason-textarea-Paternity:focus,
+.comment-textarea-Paternity:focus {
+  outline: none;
+  border-color: #000000; /* Use consistent focus color */
+}
+
+/* --- Action Button Styles --- */
+.action-buttons-Paternity {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  padding-top: 0;
+  margin-bottom: 0;
+  align-items: flex-start;
+}
+
+.approval-button-Paternity {
+  padding: 8px 20px;
+  border: 1px solid rgba(56, 174, 224, 1); /* Changed border */
+  background-color: rgba(56, 174, 224, 1);
+  color: white;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.cancel-blue-button-Paternity {
+  padding: 8px 20px;
+  border: 1px solid rgba(56, 174, 224, 1);
+  background-color: white;
+  color: rgba(32, 34, 36, 1);
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* --- View Policies Styles --- */
+.view-policies-section-Paternity {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 0;
+  margin-top: 12px;
+  cursor: pointer;
+  color: #666666;
+  padding-top: 0;
+}
+
+.view-policies-icon-Paternity {
+  width: 18px;
+  height: 18px;
+}
+
+.view-policies-text-Paternity {
+  font-size: 14px;
+  text-decoration: none;
+  color: #666666;
+}
+
+/* --- Other Styles (Transfer Workflow - if needed, not included in JSX) --- */
+/* Add -Paternity suffix if you use these */
+/* .transfer-workflow-section, etc. */
+
+/* --- Responsive Design --- */
+@media (max-width: 1200px) {
+  /* Adjust breakpoint if needed */
+  .apply-cancel-container-Paternity .row-Paternity,
+  .apply-cancel-container-Paternity .row-Paternity.controls-row-Paternity {
+    grid-template-columns: repeat(2, 1fr); /* Switch to 2 columns */
+  }
+  .control-Paternity.add-to-list-Paternity {
+    grid-column: span 2; /* Make button full width in 2-column layout */
+    justify-self: center; /* Center the button */
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .apply-leave-container-Paternity {
+    padding: 16px;
+  }
+
+  .apply-leave-section-Paternity {
+    margin: 8px;
+    padding: 16px;
+  }
+
+  .apply-cancel-container-Paternity .row-Paternity,
+  .apply-cancel-container-Paternity .row-Paternity.controls-row-Paternity {
+    grid-template-columns: 1fr; /* Switch to 1 column */
+    gap: 16px; /* Reduce gap */
+  }
+
+  .control-Paternity.add-to-list-Paternity {
+    grid-column: span 1; /* Reset span */
+    justify-self: end; /* Align button right */
+    justify-content: flex-end;
+  }
+
+  .request-type-options-Paternity {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .action-buttons-Paternity {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .approval-button-Paternity,
+  .cancel-blue-button-Paternity {
+    width: 100%;
+  }
+}
+
+/* --- DatePicker Z-index --- */
+.react-datepicker-popper {
+  z-index: 2000 !important;
+}

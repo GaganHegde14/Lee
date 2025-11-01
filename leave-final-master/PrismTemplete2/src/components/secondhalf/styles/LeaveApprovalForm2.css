@@ -1,0 +1,265 @@
+.leave-approval-form {
+  background: rgba(249, 250, 251, 1);
+  margin: 0 24px 24px 24px;
+  padding: 10.5px 24px 24px 24px;
+  border-radius: 8px;
+}
+
+.section-header {
+  margin-bottom: 20px;
+}
+
+.section-title-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.section-icon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.section-title {
+  font-family: 'Samsung InterFace', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #333;
+  margin: 0;
+}
+
+.transfer-header {
+  display: flex;
+  gap: 8px;
+  margin: 39px 0 16px 0;
+}
+
+.transfer-workflow-icon {
+  /* Bleed to the edges of the leave-approval-form which has 24px padding */
+  width: calc(100% + 48px);
+  margin-right: -24px;
+  height: auto;
+}
+
+.transfer-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+}
+
+.section-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #333;
+  margin: 16px 0 8px 0;
+}
+
+.radio-group {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.radio-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  cursor: pointer;
+  position: relative;
+}
+
+.radio-option input[type="radio"] {
+  opacity: 0;
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.radio-option .custom-radio {
+  width: 16px;
+  height: 16px;
+  background-image: url('../assets/checkbox-unchecked.svg');
+  background-size: contain;
+  background-repeat: no-repeat;
+  display: inline-block;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.radio-option input[type="radio"]:checked + .custom-radio {
+  background-image: url('../assets/checkbox-checked.svg');
+}
+
+/* Keep label text color unchanged (black). Only the radio control uses accent-color. */
+
+.radio-label {
+  font-size: 14px;
+  color: #333;
+}
+
+.radio-label.selected {
+  font-weight: 700;
+}
+
+.transfer-to-section {
+  margin-bottom: 16px;
+}
+
+.field-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.transfer-input {
+  width: 100%;
+  max-width: 100%;
+  height: 50px;
+  padding: 16px 16px 16px 16px;
+  border: 0.5px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+  opacity: 1;
+}
+
+.reason-textarea {
+  width: 100%;
+  max-width: 100%;
+  height: 90px;
+  padding: 30px 16px 16px 16px;
+  border: 0.5px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  background: rgba(245, 245, 245, 1);
+  resize: none;
+  margin-bottom: 40px;
+  box-sizing: border-box;
+  line-height: 1.5;
+  text-align: left;
+  opacity: 1;
+  display: flex;
+  align-items: center;
+}
+
+.reason-textarea::placeholder {
+  color: #9ca3af;
+  vertical-align: middle;
+  line-height: 1.5;
+}
+
+.comment-textarea::placeholder {
+  color: #9ca3af;
+  vertical-align: middle;
+  line-height: 1.5;
+  text-align: left;
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.transfer-button-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 32px;
+  margin-bottom: 58px;
+}
+
+.transfer-wf-button {
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  padding: 0;
+  display: block;
+  object-fit: contain;
+  overflow: visible;
+}
+
+.acknowledgement {
+  margin: 20px 0 32px 0;
+}
+
+.acknowledgement-label {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+.ack-checkbox {
+  accent-color: rgba(56, 174, 224, 1);
+  appearance: none;
+  background-image: url('../assets/check-blank.svg');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  width: 19px;
+  height: 19px;
+  border: none;
+  padding: 0;
+  margin: 0;
+  margin-top: 10px;
+}
+
+.ack-checkbox:checked {
+  background-image: url('../assets/check-tick.svg');
+}
+
+.ack-text {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .leave-approval-form {
+    padding: 20px;
+  }
+
+  .section-header {
+    padding: 16px 20px;
+    background: #ffffff;
+    border: 1px solid #e4e7ec;
+    border-radius: 6px;
+    margin-bottom: 20px;
+  }
+
+  .section-title-group {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .section-icon {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+  }
+
+  .section-title {
+    font-family: 'Samsung InterFace', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #333;
+    margin: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .transfer-workflow-icon {
+    width: calc(100% + 40px);
+    margin-left: -20px;
+    margin-right: -20px;
+  }
+}

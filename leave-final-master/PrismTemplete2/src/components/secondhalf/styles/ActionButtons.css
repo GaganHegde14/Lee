@@ -1,0 +1,54 @@
+/* Action Buttons - Based on Figma 3312:49009 and 3312:49010 */
+.action-buttons-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 24px;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.action-button {
+  font-family: 'Samsung InterFace', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 14px;
+  line-height: 1;
+  padding: 12px;
+  border-radius: 4px;
+  border: 1px solid #38aee0;
+  cursor: pointer;
+  min-width: 90px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.reject-button {
+  background: #ffffff;
+  color: #202224;
+  font-weight: 400;
+}
+
+.approve-button {
+  background: #38aee0;
+  color: #f5f5f5;
+  font-weight: 700;
+  border-color: #38aee0;
+}
+
+.approval-button-img {
+  cursor: pointer;
+  display: block;
+  height: 40px;
+  width: auto;
+}
+
+@media (max-width: 768px) {
+  .action-buttons-container {
+    gap: 8px;
+  }
+  
+  .action-button {
+    min-width: 80px;
+    font-size: 13px;
+  }
+}

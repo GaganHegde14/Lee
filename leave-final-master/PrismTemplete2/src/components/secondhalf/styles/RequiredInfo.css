@@ -1,0 +1,53 @@
+.required-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: default;
+  margin: 0;
+  padding: 16px 32px;
+}
+
+.required-info-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.required-info-icon {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.required-info-icon svg {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+.info-icon-wrapper {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.info-icon-wrapper img {
+  width: 20px;
+  height: 20px;
+  display: block;
+  margin-left: -2525px;
+}
+
+.required-text {
+  font-size: 18px;
+  font-weight: 700;
+  color: #333333;
+  font-family: "Samsung InterFace", "Segoe UI", Arial, sans-serif;
+  line-height: 1;
+}

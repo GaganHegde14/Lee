@@ -1,0 +1,569 @@
+.apply-leave-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0;
+  background: #ffffff;
+  font-family: "Samsung InterFace", "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  width: 100%;
+  min-height: 100vh;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  overflow-x: hidden;
+}
+
+.employee-submit-text {
+  font-size: 0.65em;
+  font-weight: 600;
+}
+
+.apply-leave-section {
+  background: #f9fafb;
+  padding: 20px 24px;
+  margin: 0 16px 16px 16px;
+  border-radius: 8px;
+}
+
+.apply-leave-content {
+  max-width: none;
+  margin: 0;
+  width: 100%;
+}
+
+.apply-approval-section {
+  background: transparent;
+  border-radius: 0;
+  padding: 0;
+  box-shadow: none;
+}
+
+.apply-approval-section .section-header {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 12px !important;
+  margin-bottom: 20px;
+  border-bottom: none;
+  flex-wrap: nowrap !important;
+  line-height: 1 !important;
+}
+
+.apply-approval-section .apply-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  display: block;
+}
+
+.apply-approval-section .section-title {
+  font-size: 18px !important;
+  font-weight: 700 !important;
+  color: #333 !important;
+  flex-shrink: 0;
+  line-height: 20px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.request-type-section {
+  margin-bottom: 20px;
+}
+
+.request-type-label {
+  display: block;
+  font-weight: 650;
+  color: #333;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+.request-type-options {
+  display: flex;
+  gap: 32px;
+}
+
+.request-type-options .radio-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  position: relative;
+}
+
+.request-type-options .radio-option input[type="radio"] {
+  margin: 0;
+  width: 18px;
+  height: 18px;
+  appearance: none;
+  border: 2px solid #dee2e6;
+  border-radius: 50%;
+  background: white;
+  position: relative;
+  cursor: pointer;
+}
+
+.request-type-options .radio-option input[type="radio"]:checked {
+  border-color: #38aee0;
+  background: white;
+}
+
+.request-type-options .radio-option input[type="radio"]:checked::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #38aee0;
+}
+
+.request-type-options .radio-option input[type="radio"]:checked + .radio-text {
+  font-weight: 500;
+  color: #333;
+}
+
+.leave-list-section {
+  margin-bottom: 20px;
+}
+
+.leave-list-title {
+  font-size: 15px;
+  font-weight: 650;
+  color: #333;
+  margin-bottom: 0;
+  background: white;
+  padding: 12px 35px;
+  border: 1px solid #e0e0e0;
+  border-bottom: none;
+  border-radius: 6px 6px 0 0;
+}
+
+.leave-table-container {
+  overflow-x: auto;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+}
+
+.leave-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  table-layout: fixed;
+}
+
+.leave-table th {
+  background: #eff6ff;
+  padding: 12px 35px;
+  text-align: left;
+  font-weight: 600;
+  color: #333;
+  border-bottom: 1px solid #e0e0e0;
+  font-size: 14px;
+}
+
+.leave-table td {
+  padding: 12px 35px;
+  border-bottom: 1px solid #e0e0e0;
+  color: #333;
+  font-size: 14px;
+  vertical-align: middle;
+}
+
+.leave-table th:nth-child(1),
+.leave-table td:nth-child(1) {
+  width: 120px;
+  padding-left: 35px;
+}
+
+.leave-table th:nth-child(2),
+.leave-table td:nth-child(2) {
+  width: 160px;
+  padding-left: 100px;
+}
+
+.leave-table th:nth-child(3),
+.leave-table td:nth-child(3) {
+  width: 160px;
+  padding-left: 80px;
+}
+
+.leave-table th:nth-child(4),
+.leave-table td:nth-child(4) {
+  width: 160px;
+  padding-left: 80px;
+}
+
+.leave-table th:nth-child(5),
+.leave-table td:nth-child(5) {
+  width: 120px;
+  text-align: center;
+  padding-left: 80px;
+  padding-right: 60px;
+}
+
+.leave-table tr:last-child td {
+  border-bottom: none;
+}
+
+.leave-table input[type="checkbox"] {
+  cursor: pointer;
+  width: 16px;
+  height: 16px;
+  appearance: none;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  background: #f9fafb;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.leave-table input[type="checkbox"]:checked {
+  border-color: #38aee0;
+  background: #38aee0;
+}
+
+.leave-table input[type="checkbox"]:checked::before {
+  content: "✓";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 11px;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.leave-table th input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+}
+
+.leave-table tr:hover {
+  background-color: #f8f9fa;
+}
+
+.reason-section {
+  margin-bottom: 16px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.reason-label {
+  display: block;
+  font-weight: 650;
+  color: #333;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.reason-textarea {
+  width: 100%;
+  height: 90px;
+  min-height: 90px;
+  max-height: 90px;
+  padding: 0 12px; /* horizontal padding only */
+  display: block;
+  line-height: 1.4; /* normal line height for proper text flow */
+  text-align: left;
+  border: 1px solid #d0d5dd;
+  background-color: white;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+  color: #333;
+  resize: none;
+  /* Use padding-top to maintain vertical centering without breaking text input */
+  padding-top: 30px;
+  padding-bottom: 5px;
+  overflow-y: auto; /* allow scrolling for longer text */
+  box-sizing: border-box;
+  margin: 0;
+}
+
+.reason-textarea:focus {
+  outline: none;
+  border-color: #38aee0;
+  box-shadow: 0 0 0 2px rgba(56, 174, 224, 0.25);
+}
+
+.comment-section {
+  margin-bottom: 16px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.comment-label {
+  display: block;
+  font-weight: 650;
+  color: #333;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.comment-textarea {
+  width: 100%;
+  height: 90px;
+  min-height: 90px;
+  max-height: 90px;
+  padding: 0 12px; /* horizontal padding only */
+  display: block;
+  line-height: 1.4; /* normal line height for proper text flow */
+  text-align: left;
+  border: 1px solid #d0d0d0;
+  background-color: white;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+  color: #333;
+  resize: none;
+  /* Use padding-top to maintain vertical centering without breaking text input */
+  padding-top: 30px;
+  padding-bottom: 5px;
+  overflow-y: auto; /* allow scrolling for longer text */
+  box-sizing: border-box;
+  margin: 0;
+}
+
+.comment-textarea:focus {
+  outline: none;
+  border-color: #38aee0;
+  box-shadow: 0 0 0 2px rgba(56, 174, 224, 0.25);
+}
+
+.view-policies-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 0;
+  margin-top: 12px;
+  cursor: pointer;
+  color: #666666;
+  padding-top: 0;
+}
+
+.view-policies-icon {
+  width: 18px;
+  height: 18px;
+}
+
+.view-policies-text {
+  font-size: 14px;
+  text-decoration: none;
+  color: #666666;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  padding-top: 0;
+  margin-bottom: 0;
+  align-items: flex-start;
+}
+
+.reject-button {
+  padding: 8px 20px;
+  border: 2px solid #38aee0;
+  background-color: white;
+  color: #202224;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 350;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.approval-button {
+  padding: 8px 20px;
+  border: 2px solid #38aee0;
+  background-color: #38aee0;
+  color: white;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.transfer-workflow-section {
+  margin-top: 20px;
+  margin-left: -24px;
+  margin-right: -24px;
+  overflow: hidden;
+}
+
+.transfer-workflow-header {
+  background-color: #eff6ff;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.transfer-workflow-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.transfer-workflow-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  flex-grow: 1;
+}
+
+.dropdown-arrow-icon {
+  width: 20px;
+  height: 20px;
+  margin-left: 16px;
+}
+
+.transfer-workflow-content {
+  background: transparent;
+  padding: 20px;
+}
+
+.transfer-to-section {
+  margin-bottom: 16px;
+}
+
+.transfer-to-label {
+  display: block;
+  font-weight: 650;
+  color: #333;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.transfer-to-input {
+  width: 100%;
+  height: 40px;
+  padding: 8px 12px;
+  border: 1px solid #d0d0d0;
+  background-color: white;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+  color: #333;
+  box-sizing: border-box;
+}
+
+.transfer-to-input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.transfer-comment-section {
+  margin-bottom: 16px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.transfer-comment-label {
+  display: block;
+  font-weight: 650;
+  color: #333;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.transfer-comment-textarea {
+  width: 100%;
+  height: 90px;
+  min-height: 90px;
+  max-height: 90px;
+  padding: 0 12px; /* horizontal padding only */
+  display: block;
+  line-height: 1.4; /* normal line height for proper text flow */
+  text-align: left;
+  border: 1px solid #d0d0d0;
+  background-color: white;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+  color: #333;
+  resize: none;
+  /* Use padding-top to maintain vertical centering without breaking text input */
+  padding-top: 30px;
+  padding-bottom: 5px;
+  overflow-y: auto; /* allow scrolling for longer text */
+  box-sizing: border-box;
+  margin: 0;
+}
+
+.transfer-comment-textarea:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.transfer-workflow-button {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 16px;
+}
+
+.transfer-wf-button {
+  padding: 8px 7px;
+  border: 2px solid #38aee0;
+  background-color: transparent;
+  color: #38aee0;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: inherit;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.transfer-wf-icon {
+  width: 20px;
+  height: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .apply-leave-container {
+    padding: 16px;
+  }
+
+  .apply-leave-section {
+    margin: 8px;
+    padding: 16px;
+  }
+
+  .request-type-options {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .leave-table-container {
+    font-size: 12px;
+  }
+
+  .leave-table th,
+  .leave-table td {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+
+  .reject-button,
+  .approval-button {
+    width: 100%;
+  }
+}

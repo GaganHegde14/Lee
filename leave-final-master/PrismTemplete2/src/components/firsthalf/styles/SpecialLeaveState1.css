@@ -1,0 +1,613 @@
+/* --- Global Styles --- */
+html,
+body {
+  overflow-x: hidden;
+}
+
+/* --- Container Styles --- */
+.apply-leave-container-SpecialLeave {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0;
+  background: #ffffff;
+  font-family: "Samsung InterFace", "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  width: 100%;
+  min-height: 100vh;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  overflow-x: hidden;
+}
+
+.employee-submit-text-SpecialLeave {
+  font-size: 0.65em;
+  font-weight: 600;
+}
+
+/* --- Section Styles --- */
+.apply-leave-section-SpecialLeave {
+  background: #f9fafb;
+  padding: 20px 24px;
+  margin: 0 16px 16px 16px;
+  border-radius: 8px;
+}
+
+.apply-leave-content-SpecialLeave {
+  max-width: none;
+  margin: 0;
+  width: 100%;
+}
+
+.apply-approval-section-SpecialLeave {
+  background: transparent;
+  border-radius: 0;
+  padding: 0;
+  box-shadow: none;
+}
+
+/* --- Header Styles --- */
+.section-header-SpecialLeave {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  border-bottom: none;
+  position: relative;
+}
+
+.section-header-left-SpecialLeave {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.apply-icon-SpecialLeave {
+  width: 20px;
+  height: 20px;
+}
+
+.section-title-SpecialLeave {
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+}
+
+.header-right-controls-SpecialLeave {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.leave-balance-text-SpecialLeave {
+  font-size: 14px;
+  font-weight: 700;
+  color: #333;
+}
+
+.leave-days-highlight-SpecialLeave {
+  color: #009951;
+  font-weight: 700;
+}
+
+/* --- Note Panel Styles --- */
+div.section-header-SpecialLeave div.note-wrapper-SpecialLeave {
+  position: relative;
+}
+
+div.section-header-SpecialLeave
+  div.note-wrapper-SpecialLeave
+  button.note-fab-SpecialLeave {
+  position: static;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+}
+
+div.note-wrapper-SpecialLeave button.note-fab-SpecialLeave:focus {
+  outline: none;
+}
+
+div.note-wrapper-SpecialLeave .note-icon-SpecialLeave {
+  width: 29px;
+  height: 34px;
+}
+
+div.section-header-SpecialLeave
+  div.note-wrapper-SpecialLeave
+  div.note-panel-SpecialLeave {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 8px;
+  width: clamp(320px, 40vw, 540px);
+  z-index: 10;
+  background: #ffffff;
+  color: #606060;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 14px 16px;
+  font-size: 14px;
+  line-height: 1.6;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+div.section-header-SpecialLeave
+  div.note-wrapper-SpecialLeave
+  div.note-panel-SpecialLeave::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  right: 18px;
+  width: 0;
+  height: 0;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-bottom: 8px solid #ffffff;
+  filter: drop-shadow(0 -1px 0 #e0e0e0);
+}
+
+div.note-panel-SpecialLeave .note-close-SpecialLeave {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  border: none;
+  outline: none;
+  background-color: rgba(56, 174, 224, 1);
+  color: #ffffff;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-weight: 400;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  padding: 0;
+  padding-bottom: 2px;
+}
+
+div.note-panel-SpecialLeave .note-panel-header-SpecialLeave {
+  font-weight: 700;
+  font-size: 14px;
+  color: rgba(32, 34, 36, 1);
+  margin-bottom: 8px;
+}
+
+div.note-panel-SpecialLeave .note-list-SpecialLeave {
+  margin: 0;
+  padding-left: 18px;
+}
+
+/* --- Apply/Cancel Container & Controls --- */
+.apply-cancel-container-SpecialLeave {
+  background: #f9fafb;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  position: relative;
+}
+
+.apply-cancel-container-SpecialLeave .row-SpecialLeave {
+  display: grid;
+  grid-template-columns: 0.6fr 0.6fr 0.6fr auto; /* Flexible grid */
+  gap: 24px;
+  margin-bottom: 16px;
+}
+
+/* Specific grid for control rows might need adjustment based on final element count per row */
+.apply-cancel-container-SpecialLeave
+  .row-SpecialLeave.controls-row-SpecialLeave {
+  /* Adjust as needed, e.g., for 4 columns */
+  grid-template-columns: 0.6fr 0.6fr 0.6fr auto;
+  align-items: end;
+}
+
+.day-type-section-SpecialLeave {
+  margin: 0;
+}
+
+.control-SpecialLeave {
+  display: flex;
+  flex-direction: column;
+  width: 410px;
+  min-width: 200px;
+}
+.control-label-SpecialLeave {
+  display: block;
+  font-weight: 650;
+  color: #333;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+.control-select-SpecialLeave {
+  height: 48px;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  padding: 8px 36px 8px 12px;
+  background: #fff;
+  font-family: inherit;
+  appearance: none;
+  background-image: url("../assets/svg/chevron-down.svg");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 16px 16px;
+  color: rgba(32, 34, 36, 1);
+  width: 100%;
+  box-sizing: border-box;
+}
+.control-select-SpecialLeave option {
+  color: rgba(32, 34, 36, 1);
+}
+
+.date-input-SpecialLeave {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+.date-native-SpecialLeave {
+  height: 48px;
+  width: 100%;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  padding: 8px 44px 8px 12px;
+  background: #fff;
+  font-family: inherit;
+  color: rgba(32, 34, 36, 1);
+  box-sizing: border-box;
+  text-align: start;
+}
+.date-native-SpecialLeave::placeholder {
+  color: rgba(32, 34, 36, 1);
+  opacity: 1;
+}
+.react-datepicker__input-container input.date-native-SpecialLeave {
+  height: 48px;
+  width: 410px;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  padding: 8px 44px 8px 12px;
+  background: #fff;
+  font-family: inherit;
+  color: rgba(32, 34, 36, 1);
+  box-sizing: border-box;
+  text-align: start;
+}
+
+.date-button-SpecialLeave {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 2;
+}
+.date-icon-SpecialLeave {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+.add-to-list-SpecialLeave {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  justify-self: start;
+  padding-bottom: 0;
+}
+.add-to-leave-SpecialLeave {
+  height: 48px;
+  padding: 0 14px;
+  border: 1px solid rgba(232, 231, 227, 1);
+  color: rgba(56, 174, 224, 1);
+  background: rgba(255, 255, 255, 1);
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+.add-to-leave-icon-SpecialLeave {
+  width: 24px;
+  height: 24px;
+}
+.add-to-leave-text-SpecialLeave {
+  line-height: 1;
+  margin: 0;
+}
+
+/* --- Radio Button Styles --- */
+.request-type-section-SpecialLeave,
+.day-type-section-SpecialLeave {
+  margin-bottom: 0;
+}
+
+.request-type-label-SpecialLeave {
+  display: block;
+  font-weight: 650;
+  color: #333 !important;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+.request-type-options-SpecialLeave {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  height: 48px;
+}
+
+.request-type-options-SpecialLeave .radio-option-SpecialLeave {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  position: relative;
+}
+
+.request-type-options-SpecialLeave
+  .radio-option-SpecialLeave
+  input[type="radio"] {
+  margin: 0;
+  width: 18px;
+  height: 18px;
+  appearance: none;
+  border: 2px solid #dee2e6;
+  border-radius: 50%;
+  background: white;
+  position: relative;
+  cursor: pointer;
+}
+
+.request-type-options-SpecialLeave
+  .radio-option-SpecialLeave
+  input[type="radio"]:checked {
+  border-color: rgba(56, 174, 224, 1);
+  background: white;
+}
+
+.request-type-options-SpecialLeave
+  .radio-option-SpecialLeave
+  input[type="radio"]:checked::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(56, 174, 224, 1) !important;
+}
+
+.request-type-options-SpecialLeave
+  .radio-option-SpecialLeave
+  input[type="radio"]:checked
+  + .radio-text-SpecialLeave {
+  font-weight: bold;
+  color: #333;
+}
+
+.radio-text-SpecialLeave {
+  font-size: 14px;
+  color: #333 !important;
+  font-weight: normal;
+}
+
+/* --- Checkbox Styles --- */
+.acknowledgement-checkbox-SpecialLeave {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 24px;
+  margin-bottom: 24px;
+  font-size: 14px;
+  color: #333 !important;
+  font-weight: 400;
+}
+
+.acknowledgement-checkbox-SpecialLeave input[type="checkbox"] {
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  cursor: pointer;
+  accent-color: #2f80ed;
+  appearance: none;
+  border: 2px solid #333;
+  border-radius: 3px;
+  background-color: white;
+  position: relative;
+}
+
+.acknowledgement-checkbox-SpecialLeave input[type="checkbox"]:checked {
+  background-color: #2f80ed;
+  border-color: #2f80ed;
+}
+
+.acknowledgement-checkbox-SpecialLeave input[type="checkbox"]:checked::before {
+  content: "✓";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.acknowledgement-checkbox-SpecialLeave label {
+  cursor: pointer;
+  margin: 0;
+  color: #333 !important;
+}
+
+/* --- Text Area Styles --- */
+.reason-section-SpecialLeave,
+.comment-section-SpecialLeave {
+  margin-bottom: 16px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.reason-label-SpecialLeave,
+.comment-label-SpecialLeave {
+  display: block;
+  font-weight: 650;
+  color: #333;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.reason-textarea-SpecialLeave,
+.comment-textarea-SpecialLeave {
+  width: 100%;
+  min-height: 90px;
+  max-height: 150px;
+  padding: 10px 12px;
+  border: 1px solid #d0d5dd;
+  background-color: white;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+  color: #333;
+  resize: none;
+  line-height: 1.4;
+  box-sizing: border-box;
+  margin: 0;
+  align-content: center;
+}
+
+.reason-textarea-SpecialLeave:focus,
+.comment-textarea-SpecialLeave:focus {
+  outline: none;
+  border-color: #000000;
+}
+
+/* --- Action Button Styles --- */
+.action-buttons-SpecialLeave {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  padding-top: 0;
+  margin-bottom: 0;
+  align-items: flex-start;
+  margin-top: 24px;
+}
+
+.approval-button-SpecialLeave {
+  padding: 8px 20px;
+  border: 1px solid rgba(56, 174, 224, 1);
+  background-color: rgba(56, 174, 224, 1);
+  color: white;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.cancel-blue-button-SpecialLeave {
+  padding: 8px 20px;
+  border: 1px solid rgba(56, 174, 224, 1);
+  background-color: white;
+  color: rgba(32, 34, 36, 1);
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* --- View Policies Styles --- */
+.view-policies-section-SpecialLeave {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 0;
+  margin-top: 48px;
+  cursor: pointer;
+  color: #666666;
+  padding-top: 0;
+}
+
+.view-policies-icon-SpecialLeave {
+  width: 18px;
+  height: 18px;
+}
+
+.view-policies-text-SpecialLeave {
+  font-size: 14px;
+  text-decoration: none;
+  color: #666666;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 1200px) {
+  .apply-cancel-container-SpecialLeave .row-SpecialLeave {
+    grid-template-columns: repeat(2, 1fr); /* Switch to 2 columns */
+  }
+  .control-SpecialLeave.add-to-list-SpecialLeave {
+    grid-column: span 2; /* Make button full width */
+    justify-self: center;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .apply-leave-container-SpecialLeave {
+    padding: 16px;
+  }
+
+  .apply-leave-section-SpecialLeave {
+    margin: 8px;
+    padding: 16px;
+  }
+
+  .apply-cancel-container-SpecialLeave .row-SpecialLeave {
+    grid-template-columns: 1fr; /* Switch to 1 column */
+    gap: 16px;
+  }
+
+  .control-SpecialLeave.add-to-list-SpecialLeave {
+    grid-column: span 1; /* Reset span */
+    justify-self: end;
+    justify-content: flex-end;
+  }
+
+  .request-type-options-SpecialLeave {
+    flex-direction: column;
+    gap: 12px;
+    height: auto; /* Adjust height */
+    align-items: flex-start; /* Align left */
+  }
+
+  .action-buttons-SpecialLeave {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .approval-button-SpecialLeave,
+  .cancel-blue-button-SpecialLeave {
+    width: 100%;
+  }
+}
+
+/* --- DatePicker Z-index --- */
+.react-datepicker-popper {
+  z-index: 2000 !important;
+}

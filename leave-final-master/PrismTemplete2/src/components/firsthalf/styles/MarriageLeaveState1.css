@@ -1,0 +1,652 @@
+/* --- Global Styles --- */
+html,
+body {
+  overflow-x: hidden;
+}
+
+/* --- Container Styles --- */
+.apply-leave-container-MarriageLeave {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0;
+  background: #ffffff;
+  font-family: "Samsung InterFace", "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  width: 100%;
+  min-height: 100vh;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  overflow-x: hidden;
+}
+
+.employee-submit-text-MarriageLeave {
+  font-size: 0.65em;
+  font-weight: 600;
+}
+
+/* --- Section Styles --- */
+.apply-leave-section-MarriageLeave {
+  background: #f9fafb;
+  padding: 20px 24px;
+  margin: 0 16px 16px 16px;
+  border-radius: 8px;
+}
+
+.apply-leave-content-MarriageLeave {
+  max-width: none;
+  margin: 0;
+  width: 100%;
+}
+
+.apply-approval-section-MarriageLeave {
+  background: transparent;
+  border-radius: 0;
+  padding: 0;
+  box-shadow: none;
+}
+
+/* --- Header Styles --- */
+.section-header-MarriageLeave {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  border-bottom: none;
+  position: relative;
+}
+
+.section-header-left-MarriageLeave {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.apply-icon-MarriageLeave {
+  width: 20px;
+  height: 20px;
+}
+
+.section-title-MarriageLeave {
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+}
+
+.header-right-controls-MarriageLeave {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* --- Note Panel Styles --- */
+div.section-header-MarriageLeave div.note-wrapper-MarriageLeave {
+  position: relative;
+}
+
+div.section-header-MarriageLeave
+  div.note-wrapper-MarriageLeave
+  button.note-fab-MarriageLeave {
+  position: static;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+}
+
+div.note-wrapper-MarriageLeave button.note-fab-MarriageLeave:focus {
+  outline: none;
+}
+
+div.note-wrapper-MarriageLeave .note-icon-MarriageLeave {
+  width: 29px;
+  height: 34px;
+}
+
+div.section-header-MarriageLeave
+  div.note-wrapper-MarriageLeave
+  div.note-panel-MarriageLeave {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 8px;
+  width: clamp(320px, 40vw, 540px);
+  z-index: 10;
+  background: #ffffff;
+  color: #606060;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 14px 16px;
+  font-size: 14px;
+  line-height: 1.6;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+div.section-header-MarriageLeave
+  div.note-wrapper-MarriageLeave
+  div.note-panel-MarriageLeave::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  right: 18px;
+  width: 0;
+  height: 0;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-bottom: 8px solid #ffffff;
+  filter: drop-shadow(0 -1px 0 #e0e0e0);
+}
+
+div.note-panel-MarriageLeave .note-close-MarriageLeave {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  border: none;
+  outline: none;
+  background-color: rgba(56, 174, 224, 1);
+  color: #ffffff;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-weight: 400;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  padding: 0;
+  padding-bottom: 2px;
+}
+
+div.note-panel-MarriageLeave .note-panel-header-MarriageLeave {
+  font-weight: 700;
+  font-size: 14px;
+  color: rgba(32, 34, 36, 1);
+  margin-bottom: 8px;
+}
+
+div.note-panel-MarriageLeave .note-list-MarriageLeave {
+  margin: 0;
+  padding-left: 18px;
+}
+
+/* --- Apply/Cancel Container & Controls --- */
+.apply-cancel-container-MarriageLeave {
+  background: #f9fafb;
+  border-radius: 8px;
+  /* padding: 16px; */
+  margin-bottom: 16px;
+  position: relative;
+}
+
+.apply-cancel-container-MarriageLeave .row-MarriageLeave {
+  display: grid;
+  gap: 24px;
+  margin-bottom: 16px;
+  align-items: end;
+}
+.apply-cancel-container-MarriageLeave .row-MarriageLeave:last-child {
+  margin-bottom: 0;
+}
+
+/* Layout for Request Type / Day Type row */
+.apply-cancel-container-MarriageLeave
+  .row-MarriageLeave.request-and-day-MarriageLeave {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* Layout for Leave Type / Dates row */
+.apply-cancel-container-MarriageLeave
+  .row-MarriageLeave.three-col-layout-MarriageLeave {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* Layout for Checkbox / Button row */
+.apply-cancel-container-MarriageLeave
+  .row-MarriageLeave.checkbox-button-row-MarriageLeave {
+  grid-template-columns: 2fr 1fr;
+  align-items: center;
+}
+
+.day-type-section-MarriageLeave {
+  margin: 0;
+}
+
+.control-MarriageLeave {
+  display: flex;
+  flex-direction: column;
+  width: 410px;
+  min-width: 0;
+}
+.control-label-MarriageLeave {
+  display: block;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+.control-select-MarriageLeave {
+  height: 48px;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  padding: 8px 36px 8px 12px;
+  background: #fff;
+  font-family: inherit;
+  appearance: none;
+  background-image: url("../assets/svg/chevron-down.svg");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 16px 16px;
+  color: rgba(32, 34, 36, 1);
+  width: 410px;
+  box-sizing: border-box;
+}
+.control-select-MarriageLeave option {
+  color: rgba(32, 34, 36, 1);
+}
+
+.date-input-MarriageLeave {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 410px;
+}
+.date-native-MarriageLeave {
+  height: 48px;
+  width: 100%;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  padding: 8px 44px 8px 12px;
+  background: #fff;
+  font-family: inherit;
+  color: rgba(32, 34, 36, 1);
+  box-sizing: border-box;
+  text-align: center;
+}
+.date-native-MarriageLeave::placeholder {
+  color: rgba(102, 112, 133, 1);
+  opacity: 1;
+}
+.react-datepicker__input-container input.date-native-MarriageLeave {
+  height: 48px;
+  width: 410px;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  padding: 8px 44px 8px 12px;
+  background: #fff;
+  font-family: inherit;
+  color: rgba(32, 34, 36, 1);
+  box-sizing: border-box;
+  text-align: start;
+}
+.react-datepicker__input-container
+  input.date-native-MarriageLeave::placeholder {
+  color: rgba(102, 112, 133, 1);
+  opacity: 1;
+}
+
+.date-button-MarriageLeave {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 2;
+}
+.date-icon-MarriageLeave {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+.add-to-list-MarriageLeave {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  justify-self: end;
+  width: 157px;
+  height: 40px;
+  margin-right: 55px;
+}
+
+.add-to-leave-MarriageLeave {
+  height: 48px;
+  padding: 0 14px;
+  border: 1px solid rgba(232, 231, 227, 1);
+  color: rgba(56, 174, 224, 1);
+  background: rgba(255, 255, 255, 1);
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  white-space: nowrap;
+}
+.add-to-leave-icon-MarriageLeave {
+  width: 24px;
+  height: 24px;
+}
+.add-to-leave-text-MarriageLeave {
+  line-height: 1;
+  margin: 0;
+}
+
+/* --- Radio Button Styles --- */
+.request-type-section-MarriageLeave,
+.day-type-section-MarriageLeave {
+  margin-bottom: 0;
+}
+
+.request-type-label-MarriageLeave {
+  display: block;
+  font-weight: 650;
+  color: #333 !important;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+.request-type-options-MarriageLeave {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  height: 48px;
+}
+
+.request-type-options-MarriageLeave .radio-option-MarriageLeave {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  position: relative;
+}
+
+.request-type-options-MarriageLeave
+  .radio-option-MarriageLeave
+  input[type="radio"] {
+  margin: 0;
+  width: 18px;
+  height: 18px;
+  appearance: none;
+  border: 2px solid #dee2e6;
+  border-radius: 50%;
+  background: white;
+  position: relative;
+  cursor: pointer;
+}
+
+.request-type-options-MarriageLeave
+  .radio-option-MarriageLeave
+  input[type="radio"]:checked {
+  border-color: rgba(56, 174, 224, 1);
+  background: white;
+}
+
+.request-type-options-MarriageLeave
+  .radio-option-MarriageLeave
+  input[type="radio"]:checked::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(56, 174, 224, 1) !important;
+}
+
+.request-type-options-MarriageLeave
+  .radio-option-MarriageLeave
+  input[type="radio"]:checked
+  + .radio-text-MarriageLeave {
+  font-weight: bold;
+  color: #333;
+}
+
+.radio-text-MarriageLeave {
+  font-size: 14px;
+  color: #333 !important;
+  font-weight: normal;
+}
+
+/* --- Checkbox Styles --- */
+.acknowledgement-checkbox-MarriageLeave {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 14px;
+  color: #333 !important;
+  font-weight: 400;
+}
+
+.acknowledgement-checkbox-MarriageLeave input[type="checkbox"] {
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  cursor: pointer;
+  accent-color: #2f80ed;
+  appearance: none;
+  border: 2px solid #333;
+  border-radius: 3px;
+  background-color: white;
+  position: relative;
+}
+
+.acknowledgement-checkbox-MarriageLeave input[type="checkbox"]:checked {
+  background-color: #2f80ed;
+  border-color: #2f80ed;
+}
+
+.acknowledgement-checkbox-MarriageLeave input[type="checkbox"]:checked::before {
+  content: "✓";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.acknowledgement-checkbox-MarriageLeave label {
+  cursor: pointer;
+  margin: 0;
+  color: #333 !important;
+}
+
+/* --- Text Area Styles --- */
+.reason-section-MarriageLeave,
+.comment-section-MarriageLeave {
+  margin-bottom: 16px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.reason-label-MarriageLeave,
+.comment-label-MarriageLeave {
+  display: block;
+  font-weight: 650;
+  color: #333;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.reason-textarea-MarriageLeave,
+.comment-textarea-MarriageLeave {
+  width: 100%;
+  min-height: 90px;
+  max-height: 150px;
+  padding: 10px 12px;
+  border: 1px solid #d0d5dd;
+  background-color: white;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+  color: #000000;
+  resize: none;
+  line-height: 1.4;
+  box-sizing: border-box;
+  margin: 0;
+  align-content: center;
+}
+.reason-textarea-MarriageLeave::placeholder,
+.comment-textarea-MarriageLeave::placeholder {
+  color: #000000;
+  opacity: 1;
+}
+
+.reason-textarea-MarriageLeave:focus,
+.comment-textarea-MarriageLeave:focus {
+  outline: none;
+  border-color: #000000;
+}
+
+/* --- Action Button Styles --- */
+.action-buttons-MarriageLeave {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  padding-top: 0;
+  margin-bottom: 0;
+  align-items: flex-start;
+  margin-top: 48px;
+}
+
+.approval-button-MarriageLeave {
+  padding: 8px 20px;
+  border: 1px solid rgba(56, 174, 224, 1);
+  background-color: rgba(56, 174, 224, 1);
+  color: white;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.cancel-blue-button-MarriageLeave {
+  padding: 8px 20px;
+  border: 1px solid rgba(56, 174, 224, 1);
+  background-color: white;
+  color: rgba(32, 34, 36, 1);
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* --- View Policies Styles --- */
+.view-policies-section-MarriageLeave {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 0;
+  margin-top: 12px;
+  cursor: pointer;
+  color: #666666;
+  padding-top: 0;
+  margin-top: 48px;
+}
+
+.view-policies-icon-MarriageLeave {
+  width: 18px;
+  height: 18px;
+}
+
+.view-policies-text-MarriageLeave {
+  font-size: 14px;
+  text-decoration: none;
+  color: #666666;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 1200px) {
+  .apply-cancel-container-MarriageLeave .row-MarriageLeave {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .apply-cancel-container-MarriageLeave
+    .row-MarriageLeave.three-col-layout-MarriageLeave {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+  }
+  .apply-cancel-container-MarriageLeave
+    .row-MarriageLeave.three-col-layout-MarriageLeave
+    > *:nth-child(3) {
+    grid-column: 1 / span 2;
+  }
+  .apply-cancel-container-MarriageLeave
+    .row-MarriageLeave.checkbox-button-row-MarriageLeave {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .control-MarriageLeave.add-to-list-MarriageLeave {
+    justify-self: start;
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 768px) {
+  .apply-leave-container-MarriageLeave {
+    padding: 16px;
+  }
+
+  .apply-leave-section-MarriageLeave {
+    margin: 8px;
+    padding: 16px;
+  }
+
+  .apply-cancel-container-MarriageLeave .row-MarriageLeave,
+  .apply-cancel-container-MarriageLeave
+    .row-MarriageLeave.three-col-layout-MarriageLeave,
+  .apply-cancel-container-MarriageLeave
+    .row-MarriageLeave.checkbox-button-row-MarriageLeave {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .control-MarriageLeave.add-to-list-MarriageLeave {
+    grid-column: span 1;
+    justify-self: stretch;
+    justify-content: center;
+  }
+  .add-to-leave-MarriageLeave {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .request-type-options-MarriageLeave {
+    flex-direction: column;
+    gap: 12px;
+    height: auto;
+    align-items: flex-start;
+  }
+
+  .action-buttons-MarriageLeave {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .approval-button-MarriageLeave,
+  .cancel-blue-button-MarriageLeave {
+    width: 100%;
+  }
+}
+
+/* --- DatePicker Z-index --- */
+.react-datepicker-popper {
+  z-index: 2000 !important;
+}

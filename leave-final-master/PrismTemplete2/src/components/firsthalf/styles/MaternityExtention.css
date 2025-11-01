@@ -1,0 +1,769 @@
+/* --- Global Styles --- */
+html,
+body {
+  overflow-x: hidden;
+}
+
+/* --- Container Styles --- */
+.apply-leave-container-Maternity {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0;
+  background: #ffffff;
+  font-family: "Samsung InterFace", "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  width: 100%;
+  min-height: 100vh;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  overflow-x: hidden;
+}
+
+.employee-submit-text-Maternity {
+  font-size: 0.65em;
+  font-weight: 600;
+}
+
+/* --- Section Styles --- */
+.apply-leave-section-Maternity {
+  background: #f9fafb;
+  padding: 20px 24px;
+  margin: 0 16px 16px 16px;
+  border-radius: 10px;
+}
+
+.apply-leave-content-Maternity {
+  max-width: none;
+  margin: 0;
+  width: 100%;
+}
+
+.apply-approval-section-Maternity {
+  background: transparent;
+  border-radius: 0;
+  padding: 0;
+  box-shadow: none;
+}
+
+/* --- Header Styles --- */
+.section-header-Maternity {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  border-bottom: none;
+  position: relative;
+}
+
+.section-header-left-Maternity {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.apply-icon-Maternity {
+  width: 20px;
+  height: 20px;
+}
+
+.section-title-Maternity {
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+}
+
+.header-right-controls-Maternity {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.leave-balance-text-Maternity {
+  font-size: 14px;
+  font-weight: 700;
+  color: #333;
+}
+
+.leave-days-highlight-Maternity {
+  color: #009951;
+  font-weight: 700;
+}
+
+/* --- Note Panel Styles --- */
+div.section-header-Maternity div.note-wrapper-Maternity {
+  position: relative;
+}
+
+div.section-header-Maternity
+  div.note-wrapper-Maternity
+  button.note-fab-Maternity {
+  position: static;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+}
+
+div.note-wrapper-Maternity button.note-fab-Maternity:focus {
+  outline: none;
+}
+
+div.note-wrapper-Maternity .note-icon-Maternity {
+  width: 29px;
+  height: 34px;
+}
+
+div.section-header-Maternity
+  div.note-wrapper-Maternity
+  div.note-panel-Maternity {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 8px;
+  width: clamp(320px, 40vw, 540px);
+  z-index: 10;
+  background: #ffffff;
+  color: #606060;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 14px 16px;
+  font-size: 14px;
+  line-height: 1.6;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+div.section-header-Maternity
+  div.note-wrapper-Maternity
+  div.note-panel-Maternity::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  right: 18px;
+  width: 0;
+  height: 0;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-bottom: 8px solid #ffffff;
+  filter: drop-shadow(0 -1px 0 #e0e0e0);
+}
+
+div.note-panel-Maternity .note-close-Maternity {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  border: none;
+  outline: none;
+  background-color: rgba(56, 174, 224, 1);
+  color: #ffffff;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-weight: 400;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  padding: 0;
+  padding-bottom: 2px;
+}
+
+div.note-panel-Maternity .note-panel-header-Maternity {
+  font-weight: 700;
+  font-size: 14px;
+  color: rgba(32, 34, 36, 1);
+  margin-bottom: 8px;
+}
+
+div.note-panel-Maternity .note-list-Maternity {
+  margin: 0;
+  padding-left: 18px;
+}
+
+/* --- Apply/Cancel Container & Controls --- */
+.apply-cancel-container-Maternity {
+  background: #f9fafb;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  position: relative;
+  /* padding: 16px; */
+}
+
+.apply-cancel-container-Maternity .row-Maternity {
+  display: grid;
+  grid-template-columns: 0.6fr 0.6fr 0.6fr auto;
+  gap: 24px;
+  margin-bottom: 16px;
+  align-items: end;
+}
+.apply-cancel-container-Maternity .row-Maternity:last-child {
+  margin-bottom: 0;
+}
+
+/* Specific 3-column layout for the date/type row */
+.apply-cancel-container-Maternity .row-Maternity.three-col-layout-Maternity {
+  grid-template-columns: 0.6fr 0.6fr 0.6fr auto;
+}
+
+/* Specific 2-column layout for the upload/button row */
+.apply-cancel-container-Maternity .row-Maternity.upload-button-row-Maternity {
+  grid-template-columns: 2fr 1fr; /* Upload wider, button narrower */
+  align-items: end;
+}
+
+.day-type-section-Maternity {
+  margin: 0;
+}
+
+.control-Maternity {
+  display: flex;
+  flex-direction: column;
+  width: 410px;
+  min-width: 0;
+}
+.control-label-Maternity {
+  display: block;
+  font-weight: 650;
+  color: #333;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+.control-select-Maternity {
+  height: 48px;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  padding: 8px 36px 8px 12px;
+  background: #fff;
+  font-family: inherit;
+  appearance: none;
+  background-image: url("../assets/svg/chevron-down.svg");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 16px 16px;
+  color: rgba(32, 34, 36, 1);
+  width: 100%;
+  box-sizing: border-box;
+}
+.control-select-Maternity option {
+  color: rgba(32, 34, 36, 1);
+}
+
+.date-input-Maternity {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 410px;
+}
+.date-native-Maternity {
+  height: 48px;
+  width: 100%;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  padding: 8px 44px 8px 12px;
+  background: #fff;
+  font-family: inherit;
+  color: rgba(32, 34, 36, 1);
+  box-sizing: border-box;
+  text-align: center;
+}
+.date-native-Maternity::placeholder {
+  color: rgba(102, 112, 133, 1);
+  opacity: 1;
+}
+.react-datepicker__input-container input.date-native-Maternity {
+  height: 48px;
+  width: 410px;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  padding: 8px 44px 8px 12px;
+  background: #fff;
+  font-family: inherit;
+  color: rgba(32, 34, 36, 1);
+  box-sizing: border-box;
+  text-align: start;
+}
+.react-datepicker__input-container input.date-native-Maternity::placeholder {
+  color: rgba(102, 112, 133, 1);
+  opacity: 1;
+}
+
+.date-button-Maternity {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  pointer-events: none; /* Icon doesn't block clicks on input */
+  z-index: 2;
+}
+.date-icon-Maternity {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+.add-to-list-Maternity {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding-bottom: 0;
+  width: 157px;
+  margin-bottom: 55px;
+  justify-self: flex-end;
+  margin-right: 50px;
+}
+.add-to-leave-Maternity {
+  height: 48px;
+  padding: 0 14px;
+  border: 1px solid rgba(232, 231, 227, 1);
+  color: rgba(56, 174, 224, 1);
+  background: rgba(255, 255, 255, 1);
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  white-space: nowrap;
+}
+.add-to-leave-icon-Maternity {
+  width: 24px;
+  height: 24px;
+}
+.add-to-leave-text-Maternity {
+  line-height: 1;
+  margin: 0;
+}
+
+/* --- Radio Button Styles --- */
+.request-type-section-Maternity,
+.day-type-section-Maternity {
+  margin-bottom: 0;
+}
+
+.request-type-label-Maternity {
+  display: block;
+  font-weight: 650;
+  color: #333 !important;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+.request-type-options-Maternity {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  height: 48px;
+}
+
+.request-type-options-Maternity .radio-option-Maternity {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  position: relative;
+}
+
+.request-type-options-Maternity .radio-option-Maternity input[type="radio"] {
+  margin: 0;
+  width: 18px;
+  height: 18px;
+  appearance: none;
+  border: 2px solid #dee2e6;
+  border-radius: 50%;
+  background: white;
+  position: relative;
+  cursor: pointer;
+}
+
+.request-type-options-Maternity
+  .radio-option-Maternity
+  input[type="radio"]:checked {
+  border-color: rgba(56, 174, 224, 1);
+  background: white;
+}
+
+.request-type-options-Maternity
+  .radio-option-Maternity
+  input[type="radio"]:checked::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(56, 174, 224, 1) !important;
+}
+
+.request-type-options-Maternity
+  .radio-option-Maternity
+  input[type="radio"]:checked
+  + .radio-text-Maternity {
+  font-weight: bold;
+  color: #333;
+}
+
+.radio-text-Maternity {
+  font-size: 14px;
+  color: #333 !important;
+  font-weight: normal;
+}
+
+/* --- File Upload Styles --- */
+.file-upload-control-Maternity {
+  /* Inherits display:flex, flex-direction: column from .control-Maternity */
+  margin-bottom: 16px; /* Space below the upload control */
+  width: 415px;
+}
+
+/* The main dashed box container, acts as a label */
+.file-upload-wrapper-Maternity {
+  display: flex;
+  align-items: center;
+  border: 2px dashed #e0e0e0; /* Dashed border */
+  border-radius: 8px;
+  background-color: #fff;
+  height: 56px; /* Approximate height */
+  padding-left: 4px;
+  padding-right: 4px;
+  overflow: hidden;
+  cursor: pointer; /* Indicates it's clickable */
+  position: relative; /* For focus outline and absolute positioning inside */
+}
+
+/* Container for the icon and text block (left side) */
+.file-upload-content-Maternity {
+  display: flex;
+  align-items: center;
+  gap: 16px; /* Space between icon area and text */
+  flex-grow: 1; /* Takes available space */
+}
+
+/* Circular area holding the icons */
+.file-upload-icon-area-Maternity {
+  position: relative; /* Anchor for the absolute positioned images */
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0; /* Prevent shrinking */
+}
+
+/* Background ellipse image */
+.upload-bg-ellipse-Maternity {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Cover the 40x40 area */
+}
+
+/* Foreground cloud icon */
+.upload-fg-icon-Maternity {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* Center the icon */
+  width: 20px; /* Adjust size as needed */
+  height: 20px;
+  z-index: 1; /* Ensure icon is above ellipse */
+}
+
+/* Container for the text lines */
+.file-upload-text-Maternity {
+  display: flex;
+  flex-direction: column;
+}
+
+/* "Choose File" or the selected file name text */
+.choose-file-text-Maternity {
+  font-size: 14px;
+  font-weight: 500;
+  color: #667085; /* Default/placeholder color */
+  margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer; /* Inherit cursor from wrapper */
+}
+/* Style for when a file is chosen */
+.choose-file-text-Maternity.file-chosen {
+  color: #344054; /* Darker color for chosen file name */
+}
+
+/* "PDF format..." text */
+.file-format-info-Maternity {
+  font-size: 12px;
+  color: #98a2b3; /* Lighter info color */
+}
+
+/* The "Upload" button on the right */
+.file-upload-button-Maternity {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 85px;
+  height: 36px;
+  padding: 8px 12px;
+  border: 1px solid #38aee0;
+  border-radius: 8px;
+  background-color: #fff;
+  color: #38aee0;
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
+  flex-shrink: 0;
+  box-sizing: border-box;
+  margin-right: 10px;
+}
+.file-upload-button-Maternity:hover {
+  background-color: #f0f2f5; /* Slight hover effect */
+}
+.file-upload-button-Maternity img {
+  width: 16px;
+  height: 16px;
+  vertical-align: middle;
+}
+
+/* Focus style for the overall wrapper when interacting */
+.file-upload-wrapper-Maternity:focus-within {
+  outline: 2px solid #38aee0; /* Your blue color */
+  outline-offset: 1px;
+}
+
+/* Hide the actual file input element */
+input#file-upload-maternity {
+  display: none;
+}
+
+/* Ensure the control label has the red asterisk style */
+.control-label-Maternity .required-asterisk-Maternity {
+  color: red;
+  font-weight: bold;
+  margin-left: 2px;
+}
+
+/* --- Checkbox Styles --- */
+.acknowledgement-checkbox-Maternity {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 24px;
+  margin-bottom: 24px;
+  font-size: 14px;
+  color: #333 !important;
+  font-weight: 400;
+}
+
+.acknowledgement-checkbox-Maternity input[type="checkbox"] {
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  cursor: pointer;
+  accent-color: #2f80ed;
+  appearance: none;
+  border: 2px solid #333;
+  border-radius: 3px;
+  background-color: white;
+  position: relative;
+}
+
+.acknowledgement-checkbox-Maternity input[type="checkbox"]:checked {
+  background-color: #2f80ed;
+  border-color: #2f80ed;
+}
+
+.acknowledgement-checkbox-Maternity input[type="checkbox"]:checked::before {
+  content: "✓";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.acknowledgement-checkbox-Maternity label {
+  cursor: pointer;
+  margin: 0;
+  color: #333 !important;
+}
+
+/* --- Text Area Styles --- */
+.reason-section-Maternity,
+.comment-section-Maternity {
+  margin-bottom: 16px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.reason-label-Maternity,
+.comment-label-Maternity {
+  display: block;
+  font-weight: 650;
+  color: #333;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.reason-textarea-Maternity,
+.comment-textarea-Maternity {
+  width: 100%;
+  min-height: 90px;
+  max-height: 150px;
+  padding: 10px 12px;
+  border: 1px solid #d0d5dd;
+  background-color: white;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+  color: #333;
+  resize: none;
+  line-height: 1.4;
+  box-sizing: border-box;
+  margin: 0;
+  align-content: center;
+}
+.reason-textarea-Maternity::placeholder,
+.comment-textarea-Maternity::placeholder {
+  color: #000000;
+  opacity: 1;
+}
+
+.reason-textarea-Maternity:focus,
+.comment-textarea-Maternity:focus {
+  outline: none;
+  border-color: #000000;
+}
+
+/* --- Action Button Styles --- */
+.action-buttons-Maternity {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  padding-top: 0;
+  margin-bottom: 0;
+  align-items: flex-start;
+  margin-top: 45px;
+}
+
+.approval-button-Maternity {
+  padding: 8px 20px;
+  border: 1px solid rgba(56, 174, 224, 1);
+  background-color: rgba(56, 174, 224, 1);
+  color: white;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.cancel-blue-button-Maternity {
+  padding: 8px 20px;
+  border: 1px solid rgba(56, 174, 224, 1);
+  background-color: white;
+  color: rgba(32, 34, 36, 1);
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* --- View Policies Styles --- */
+.view-policies-section-Maternity {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 0;
+  margin-top: 12px;
+  cursor: pointer;
+  color: #666666;
+  padding-top: 0;
+  margin-top: 45px;
+}
+
+.view-policies-icon-Maternity {
+  width: 18px;
+  height: 18px;
+}
+
+.view-policies-text-Maternity {
+  font-size: 14px;
+  text-decoration: none;
+  color: #666666;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 1200px) {
+  .apply-cancel-container-Maternity .row-Maternity {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .control-Maternity.add-to-list-Maternity {
+    grid-column: span 2;
+    justify-self: center;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .apply-leave-container-Maternity {
+    padding: 16px;
+  }
+
+  .apply-leave-section-Maternity {
+    margin: 8px;
+    padding: 16px;
+  }
+
+  .apply-cancel-container-Maternity .row-Maternity {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .control-Maternity.add-to-list-Maternity {
+    grid-column: span 1;
+    justify-self: end;
+    justify-content: flex-end;
+  }
+
+  .request-type-options-Maternity {
+    flex-direction: column;
+    gap: 12px;
+    height: auto;
+    align-items: flex-start;
+  }
+
+  .action-buttons-Maternity {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .approval-button-Maternity,
+  .cancel-blue-button-Maternity {
+    width: 100%;
+  }
+}
+
+/* --- DatePicker Z-index --- */
+.react-datepicker-popper {
+  z-index: 2000 !important;
+}

@@ -1,0 +1,645 @@
+/* --- Global Styles --- */
+html,
+body {
+  overflow-x: hidden;
+}
+
+/* --- Container Styles --- */
+.apply-leave-container-LossOfPay {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0;
+  background: #ffffff;
+  font-family: "Samsung InterFace", "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  width: 100%;
+  min-height: 100vh;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  overflow-x: hidden;
+}
+
+.employee-submit-text-LossOfPay {
+  font-size: 0.65em;
+  font-weight: 600;
+}
+
+/* --- Section Styles --- */
+.apply-leave-section-LossOfPay {
+  background: #f9fafb;
+  padding: 20px 24px;
+  margin: 0 16px 16px 16px; /* Keep bottom margin */
+  border-radius: 8px;
+}
+
+.apply-leave-content-LossOfPay {
+  max-width: none;
+  margin: 0;
+  width: 100%;
+}
+
+.apply-approval-section-LossOfPay {
+  background: transparent;
+  border-radius: 0;
+  padding: 0;
+  box-shadow: none;
+}
+
+/* --- Header Styles --- */
+.section-header-LossOfPay {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  border-bottom: none;
+  position: relative;
+}
+
+.section-header-left-LossOfPay {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.apply-icon-LossOfPay {
+  width: 20px;
+  height: 20px;
+}
+
+.section-title-LossOfPay {
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+}
+
+.header-right-controls-LossOfPay {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* --- Note Panel Styles --- */
+div.section-header-LossOfPay div.note-wrapper-LossOfPay {
+  position: relative;
+}
+
+div.section-header-LossOfPay
+  div.note-wrapper-LossOfPay
+  button.note-fab-LossOfPay {
+  position: static;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+}
+
+div.note-wrapper-LossOfPay button.note-fab-LossOfPay:focus {
+  outline: none;
+}
+
+div.note-wrapper-LossOfPay .note-icon-LossOfPay {
+  width: 29px;
+  height: 34px;
+}
+
+div.section-header-LossOfPay
+  div.note-wrapper-LossOfPay
+  div.note-panel-LossOfPay {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 8px;
+  width: clamp(320px, 40vw, 540px);
+  z-index: 10;
+  background: #ffffff;
+  color: #606060;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 14px 16px;
+  font-size: 14px;
+  line-height: 1.6;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+div.section-header-LossOfPay
+  div.note-wrapper-LossOfPay
+  div.note-panel-LossOfPay::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  right: 18px;
+  width: 0;
+  height: 0;
+  border-left: 8px solid transparent;
+  border-right: 8px solid transparent;
+  border-bottom: 8px solid #ffffff;
+  filter: drop-shadow(0 -1px 0 #e0e0e0);
+}
+
+div.note-panel-LossOfPay .note-close-LossOfPay {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  border: none;
+  outline: none;
+  background-color: rgba(56, 174, 224, 1);
+  color: #ffffff;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-weight: 400;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  padding: 0;
+  padding-bottom: 2px;
+}
+
+div.note-panel-LossOfPay .note-panel-header-LossOfPay {
+  font-weight: 700;
+  font-size: 14px;
+  color: rgba(32, 34, 36, 1);
+  margin-bottom: 8px;
+}
+
+div.note-panel-LossOfPay .note-list-LossOfPay {
+  margin: 0;
+  padding-left: 18px;
+}
+
+/* --- Apply/Cancel Container & Controls --- */
+.apply-cancel-container-LossOfPay {
+  background: #f9fafb;
+  border-radius: 8px;
+  /* padding: 16px;
+  margin-bottom: 16px; */
+  position: relative;
+}
+
+.apply-cancel-container-LossOfPay .row-LossOfPay {
+  display: grid;
+  gap: 24px;
+  margin-bottom: 16px;
+  align-items: end;
+}
+.apply-cancel-container-LossOfPay .row-LossOfPay:last-child {
+  margin-bottom: 0;
+}
+
+/* Layout for Request Type / Day Type row */
+.apply-cancel-container-LossOfPay .row-LossOfPay.request-and-day-LossOfPay {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* Layout for Leave Type / Dates row */
+.apply-cancel-container-LossOfPay .row-LossOfPay.three-col-layout-LossOfPay {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* Layout for Checkbox / Button row */
+.apply-cancel-container-LossOfPay .row-LossOfPay.checkbox-button-row-LossOfPay {
+  grid-template-columns: 2fr 1fr;
+  align-items: center;
+}
+
+.day-type-section-LossOfPay {
+  margin: 0;
+}
+
+.control-LossOfPay {
+  display: flex;
+  flex-direction: column;
+  width: 410px;
+  min-width: 0;
+}
+.control-label-LossOfPay {
+  display: block;
+  font-weight: 650;
+  color: #333;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+.control-select-LossOfPay {
+  height: 48px;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  padding: 8px 36px 8px 12px;
+  background: #fff;
+  font-family: inherit;
+  appearance: none;
+  background-image: url("../assets/svg/chevron-down.svg");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 16px 16px;
+  color: rgba(32, 34, 36, 1);
+  width: 100%;
+  box-sizing: border-box;
+}
+.control-select-LossOfPay option {
+  color: rgba(32, 34, 36, 1);
+}
+
+.date-input-LossOfPay {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 410px;
+}
+.date-native-LossOfPay {
+  height: 48px;
+  width: 100%;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  padding: 8px 44px 8px 12px;
+  background: #fff;
+  font-family: inherit;
+  color: rgba(32, 34, 36, 1);
+  box-sizing: border-box;
+  text-align: center;
+}
+.date-native-LossOfPay::placeholder {
+  color: rgba(102, 112, 133, 1);
+  opacity: 1;
+}
+.react-datepicker__input-container input.date-native-LossOfPay {
+  height: 48px;
+  width: 410px;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  padding: 8px 44px 8px 12px;
+  background: #fff;
+  font-family: inherit;
+  color: rgba(32, 34, 36, 1);
+  box-sizing: border-box;
+  text-align: start;
+}
+.react-datepicker__input-container input.date-native-LossOfPay::placeholder {
+  color: rgba(102, 112, 133, 1);
+  opacity: 1;
+}
+
+.date-button-LossOfPay {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 2;
+}
+.date-icon-LossOfPay {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+.add-to-list-LossOfPay {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  justify-self: end;
+  width: 157px;
+  height: 40px;
+  margin-top: 24px;
+  padding: 8px;
+  margin-right: 50px;
+}
+.add-to-leave-LossOfPay {
+  height: 48px;
+  padding: 0 14px;
+  border: 1px solid rgba(232, 231, 227, 1);
+  color: rgba(56, 174, 224, 1);
+  background: rgba(255, 255, 255, 1);
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  white-space: nowrap;
+}
+.add-to-leave-icon-LossOfPay {
+  width: 24px;
+  height: 24px;
+}
+.add-to-leave-text-LossOfPay {
+  line-height: 1;
+  margin: 0;
+}
+
+/* --- Radio Button Styles --- */
+.request-type-section-LossOfPay,
+.day-type-section-LossOfPay {
+  margin-bottom: 0;
+}
+
+.request-type-label-LossOfPay {
+  display: block;
+  font-weight: 650;
+  color: #333 !important;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+.request-type-options-LossOfPay {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  height: 48px;
+}
+
+.request-type-options-LossOfPay .radio-option-LossOfPay {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  position: relative;
+}
+
+.request-type-options-LossOfPay .radio-option-LossOfPay input[type="radio"] {
+  margin: 0;
+  width: 18px;
+  height: 18px;
+  appearance: none;
+  border: 2px solid #dee2e6;
+  border-radius: 50%;
+  background: white;
+  position: relative;
+  cursor: pointer;
+}
+
+.request-type-options-LossOfPay
+  .radio-option-LossOfPay
+  input[type="radio"]:checked {
+  border-color: rgba(56, 174, 224, 1);
+  background: white;
+}
+
+.request-type-options-LossOfPay
+  .radio-option-LossOfPay
+  input[type="radio"]:checked::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(56, 174, 224, 1) !important;
+}
+
+.request-type-options-LossOfPay
+  .radio-option-LossOfPay
+  input[type="radio"]:checked
+  + .radio-text-LossOfPay {
+  font-weight: bold;
+  color: #333;
+}
+
+.radio-text-LossOfPay {
+  font-size: 14px;
+  color: #333 !important;
+  font-weight: normal;
+}
+
+/* --- Checkbox Styles --- */
+.acknowledgement-checkbox-LossOfPay {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 14px;
+  color: #333 !important;
+  font-weight: 400;
+}
+
+.acknowledgement-checkbox-LossOfPay input[type="checkbox"] {
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  cursor: pointer;
+  accent-color: #2f80ed;
+  appearance: none;
+  border: 2px solid #333;
+  border-radius: 3px;
+  background-color: white;
+  position: relative;
+}
+
+.acknowledgement-checkbox-LossOfPay input[type="checkbox"]:checked {
+  background-color: #2f80ed;
+  border-color: #2f80ed;
+}
+
+.acknowledgement-checkbox-LossOfPay input[type="checkbox"]:checked::before {
+  content: "✓";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.acknowledgement-checkbox-LossOfPay label {
+  cursor: pointer;
+  margin: 0;
+  color: #333 !important;
+}
+
+/* --- Text Area Styles --- */
+.reason-section-LossOfPay,
+.comment-section-LossOfPay {
+  margin-bottom: 16px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.reason-label-LossOfPay,
+.comment-label-LossOfPay {
+  display: block;
+  font-weight: 650;
+  color: #333;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.reason-textarea-LossOfPay,
+.comment-textarea-LossOfPay {
+  width: 100%;
+  min-height: 90px;
+  max-height: 150px;
+  padding: 10px 12px;
+  border: 1px solid #d0d5dd;
+  background-color: white;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+  color: #333;
+  resize: none;
+  line-height: 1.4;
+  box-sizing: border-box;
+  margin: 0;
+  align-content: center;
+}
+.reason-textarea-LossOfPay::placeholder,
+.comment-textarea-LossOfPay::placeholder {
+  color: #000000;
+  opacity: 1;
+}
+
+.reason-textarea-LossOfPay:focus,
+.comment-textarea-LossOfPay:focus {
+  outline: none;
+  border-color: #000000;
+}
+
+/* --- Action Button Styles --- */
+.action-buttons-LossOfPay {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  padding-top: 0;
+  margin-bottom: 0;
+  align-items: flex-start;
+  margin-top: 48px;
+}
+
+.approval-button-LossOfPay {
+  padding: 8px 20px;
+  border: 1px solid rgba(56, 174, 224, 1);
+  background-color: rgba(56, 174, 224, 1);
+  color: white;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.cancel-blue-button-LossOfPay {
+  padding: 8px 20px;
+  border: 1px solid rgba(56, 174, 224, 1);
+  background-color: white;
+  color: rgba(32, 34, 36, 1);
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* --- View Policies Styles --- */
+.view-policies-section-LossOfPay {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 0;
+  margin-top: 12px;
+  cursor: pointer;
+  color: #666666;
+  padding-top: 0;
+  margin-top: 48px;
+}
+
+.view-policies-icon-LossOfPay {
+  width: 18px;
+  height: 18px;
+}
+
+.view-policies-text-LossOfPay {
+  font-size: 14px;
+  text-decoration: none;
+  color: #666666;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 1200px) {
+  .apply-cancel-container-LossOfPay .row-LossOfPay {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .apply-cancel-container-LossOfPay .row-LossOfPay.three-col-layout-LossOfPay {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+  }
+  .apply-cancel-container-LossOfPay
+    .row-LossOfPay.three-col-layout-LossOfPay
+    > *:nth-child(3) {
+    grid-column: 1 / span 2;
+  }
+  .apply-cancel-container-LossOfPay
+    .row-LossOfPay.checkbox-button-row-LossOfPay {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .control-LossOfPay.add-to-list-LossOfPay {
+    justify-self: start;
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 768px) {
+  .apply-leave-container-LossOfPay {
+    padding: 16px;
+  }
+
+  .apply-leave-section-LossOfPay {
+    margin: 8px;
+    padding: 16px;
+  }
+
+  .apply-cancel-container-LossOfPay .row-LossOfPay,
+  .apply-cancel-container-LossOfPay .row-LossOfPay.three-col-layout-LossOfPay,
+  .apply-cancel-container-LossOfPay
+    .row-LossOfPay.checkbox-button-row-LossOfPay {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .control-LossOfPay.add-to-list-LossOfPay {
+    grid-column: span 1;
+    justify-self: stretch;
+    justify-content: center;
+  }
+  .add-to-leave-LossOfPay {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .request-type-options-LossOfPay {
+    flex-direction: column;
+    gap: 12px;
+    height: auto;
+    align-items: flex-start;
+  }
+
+  .action-buttons-LossOfPay {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .approval-button-LossOfPay,
+  .cancel-blue-button-LossOfPay {
+    width: 100%;
+  }
+}
+
+/* --- DatePicker Z-index --- */
+.react-datepicker-popper {
+  z-index: 2000 !important;
+}
